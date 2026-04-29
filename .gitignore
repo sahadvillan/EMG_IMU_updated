@@ -1,0 +1,19 @@
+# Dataset (large, cloned from GitHub separately)
+emg_imu_dataset/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp files
+patch_notebook.py
+test_load.py
+check_outputs.py
+EMG_IMU_ECHO_Project_script.py
+
+# Model checkpoints
+*.keras
+*.h5
+
+# Executed notebook (large with embedded outputs)
+EMG_IMU_ECHO_Project_executed.ipynb
