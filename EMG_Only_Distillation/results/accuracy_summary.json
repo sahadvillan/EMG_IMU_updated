@@ -1,0 +1,7 @@
+{
+  "teacher_accuracy": 86.54,
+  "baseline_accuracy": 71.79,
+  "student_accuracy": 79.49,
+  "distillation_gain": 7.69,
+  "alpha": 0.5
+}
